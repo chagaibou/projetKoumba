@@ -1,0 +1,105 @@
+/* css/connexion.css */
+
+/* Reset basique et font */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body, html {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(135deg, #74ABE2 0%, #5563DE 100%);
+}
+
+/* Conteneur centré */
+.form-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 1rem;
+}
+
+/* Boîte du formulaire */
+.login-box {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 360px;
+  max-width: 100%;
+}
+
+/* Titre */
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  color: #2c3e50;
+}
+
+/* Messages d'erreur */
+.erreur {
+  background: #ffe6e6;
+  color: #e74c3c;
+  padding: 0.75rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+/* Champs texte et select */
+.login-box input[type="text"],
+.login-box input[type="email"],
+.login-box input[type="password"],
+.login-box select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+.login-box input:focus,
+.login-box select:focus {
+  border-color: #5563DE;
+  outline: none;
+}
+
+/* Bouton principal */
+.btn {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  background: #5563DE;
+  color: #fff;
+  text-align: center;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background: #3e4db7;
+}
+
+/* Petit texte et lien secondaire */
+.small {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+.small a {
+  color: #5563DE;
+  text-decoration: none;
+  font-weight: 500;
+}
+.small a:hover {
+  text-decoration: underline;
+}
